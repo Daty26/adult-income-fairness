@@ -1,0 +1,98 @@
+{
+  "best_model": "XGBoost (tuned)",
+  "tuning": [
+    {
+      "Model": "Random Forest",
+      "Search": "GridSearchCV",
+      "Pre-tuning CV PR-AUC": 0.7768926281552707,
+      "Post-tuning CV PR-AUC": 0.8107213906020906,
+      "Tuning time (s)": 115.4655435080058,
+      "Best params": {
+        "max_depth": 12,
+        "max_features": 0.3,
+        "min_samples_leaf": 3,
+        "n_estimators": 300
+      }
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Search": "RandomizedSearchCV",
+      "Pre-tuning CV PR-AUC": 0.8137345258513967,
+      "Post-tuning CV PR-AUC": 0.8275331895324575,
+      "Tuning time (s)": 129.9123510089994,
+      "Best params": {
+        "learning_rate": 0.10753189731689611,
+        "max_depth": 4,
+        "min_samples_leaf": 19,
+        "n_estimators": 154,
+        "subsample": 0.9932923543227152
+      }
+    },
+    {
+      "Model": "XGBoost",
+      "Search": "RandomizedSearchCV",
+      "Pre-tuning CV PR-AUC": 0.8257352493290984,
+      "Post-tuning CV PR-AUC": 0.8292244806797129,
+      "Tuning time (s)": 134.68560899200384,
+      "Best params": {
+        "colsample_bytree": 0.7513395116144308,
+        "learning_rate": 0.02926617522499808,
+        "max_depth": 6,
+        "min_child_weight": 1,
+        "n_estimators": 730,
+        "reg_lambda": 1.5780285080013758,
+        "subsample": 0.6579579488364892
+      }
+    }
+  ],
+  "test": {
+    "Logistic Regression (baseline)": {
+      "Accuracy": 0.8531416989128432,
+      "Balanced acc": 0.7659332428785692,
+      "Precision_0": 0.8828911253430924,
+      "Recall_0": 0.9312424607961399,
+      "F1_0": 0.9064224492192087,
+      "Precision_1": 0.7298578199052133,
+      "Recall_1": 0.6006240249609984,
+      "F1_1": 0.658964484381686,
+      "ROC-AUC": 0.9052161306395965,
+      "PR-AUC": 0.7627884354146969
+    },
+    "Random Forest (tuned)": {
+      "Accuracy": 0.8667772249861803,
+      "Balanced acc": 0.7706392429400433,
+      "Precision_0": 0.8821471113758189,
+      "Recall_0": 0.952874949738641,
+      "F1_0": 0.9161479877836626,
+      "Precision_1": 0.7943137943137943,
+      "Recall_1": 0.5884035361414457,
+      "F1_1": 0.6760268857356236,
+      "ROC-AUC": 0.9177445127559827,
+      "PR-AUC": 0.8066864876538938
+    },
+    "Gradient Boosting (tuned)": {
+      "Accuracy": 0.8766660524537805,
+      "Balanced acc": 0.7999211186782815,
+      "Precision_0": 0.8984333205961024,
+      "Recall_0": 0.9453960595094492,
+      "F1_0": 0.9213166144200627,
+      "Precision_1": 0.7875469336670838,
+      "Recall_1": 0.6544461778471139,
+      "F1_1": 0.7148537347344505,
+      "ROC-AUC": 0.9267958229386675,
+      "PR-AUC": 0.8252196203283654
+    },
+    "XGBoost (tuned)": {
+      "Accuracy": 0.8732264602911369,
+      "Balanced acc": 0.7991061475993418,
+      "Precision_0": 0.8989766869277526,
+      "Recall_0": 0.9396059509449135,
+      "F1_0": 0.918842403271469,
+      "Precision_1": 0.7713154689403167,
+      "Recall_1": 0.6586063442537702,
+      "F1_1": 0.7105189340813465,
+      "ROC-AUC": 0.9278289748397334,
+      "PR-AUC": 0.8263787948359936
+    }
+  }
+}
